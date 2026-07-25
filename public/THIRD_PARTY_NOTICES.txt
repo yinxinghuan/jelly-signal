@@ -1,0 +1,14 @@
+GSAP Jellyfish — original work by ninecodes
+https://codepen.io/ninecodes/pen/eYXXGjP
+
+Original core:
+- 17 concentric bordered circles
+- section transform: rotateX(50deg)
+- GSAP staggered yoyo motion from the innermost ring outward
+
+This adaptation preserves that baseline at ?baseline=1 and uses only the
+GSAP core package. The numerous unused CodePen plugin imports are intentionally
+not redistributed.
+
+Product adaptation and touch interaction:
+Ghost Pixel for AlterU, 2026.

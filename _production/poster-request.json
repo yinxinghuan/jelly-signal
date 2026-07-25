@@ -1,0 +1,18 @@
+{
+  "endpoint": "https://chat.aiwaves.tech/aigram/api/gen-image",
+  "origin": "https://aigram.app",
+  "rejected_sources": [
+    {
+      "url": "https://cdn.aiwaves.tech/prod/telegram/avatar/0/1784991855804897.webp",
+      "reason": "生成图错误加入平板外框与手指"
+    },
+    {
+      "url": "https://cdn.aiwaves.tech/prod/telegram/avatar/0/1784992007711444.webp",
+      "reason": "生成图错误加入相机与摄影者手部"
+    }
+  ],
+  "selected_source": "https://cdn.aiwaves.tech/prod/telegram/avatar/0/1784992169710301.webp",
+  "selected_source_file": "poster-source-3.webp",
+  "selection_note": "平台 transit 第三次生成。全画幅黑色空间内只有青/洋红同心环水母、弧形光丝、珍珠核心和声呐圆环；无手、无设备、无相机、无游戏 UI。后期只增加上方暗幕与正式标题。",
+  "prompt": "FULL BLEED square abstract 3D poster artwork, an immense floating generative light sculpture in an endless black-blue void, twenty-two razor-thin concentric cyan and magenta rings form a translucent domed medusa bell, long elegant curved luminous filaments descend freely from the ring dome around a brilliant pearl core, one vast circular sonar wave expands through dark space, sparse microscopic blue particles provide scale, sophisticated museum installation aesthetic, graphic clarity, iconic silhouette readable at 160px, upper 24 percent is clean near-black negative space, the artwork fills the square edge to edge, no photographer, no camera, no tripod, no screen, no tablet, no phone, no device, no frame, no bezel, no border, no hands, no fingers, no people, no interface, no logo, no text, no letters, no collage, 1024x1024"
+}

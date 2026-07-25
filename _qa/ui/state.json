@@ -1,0 +1,88 @@
+[
+  {
+    "viewport": "390x844-charge",
+    "charging": {
+      "pulseCount": 1,
+      "charging": true,
+      "charge": 0.37398305090807255,
+      "complete": false,
+      "shockwaves": 1
+    }
+  },
+  {
+    "viewport": "390x844",
+    "ghostCharge": {
+      "pulseCount": 0,
+      "charging": true,
+      "charge": 0.3344067795801971,
+      "complete": false,
+      "shockwaves": 0
+    },
+    "afterGhost": {
+      "pulseCount": 1,
+      "charging": false,
+      "charge": 0,
+      "complete": false,
+      "shockwaves": 1
+    },
+    "complete": {
+      "pulseCount": 3,
+      "charging": false,
+      "charge": 0,
+      "complete": true,
+      "shockwaves": 0
+    },
+    "errors": []
+  },
+  {
+    "viewport": "320x568-charge",
+    "charging": {
+      "pulseCount": 1,
+      "charging": true,
+      "charge": 0.3530508474778321,
+      "complete": false,
+      "shockwaves": 1
+    }
+  },
+  {
+    "viewport": "320x568",
+    "ghostCharge": {
+      "pulseCount": 0,
+      "charging": true,
+      "charge": 0.3841525423324714,
+      "complete": false,
+      "shockwaves": 0
+    },
+    "afterGhost": {
+      "pulseCount": 1,
+      "charging": false,
+      "charge": 0,
+      "complete": false,
+      "shockwaves": 1
+    },
+    "complete": {
+      "pulseCount": 3,
+      "charging": false,
+      "charge": 0,
+      "complete": true,
+      "shockwaves": 0
+    },
+    "errors": []
+  },
+  {
+    "viewport": "baseline-390x844",
+    "baselineState": {
+      "ringCount": 17,
+      "bodyClass": "is-baseline",
+      "firstBorder": "rgb(82, 82, 82)",
+      "state": {
+        "pulseCount": 0,
+        "charging": false,
+        "charge": 0,
+        "complete": false,
+        "shockwaves": 0
+      }
+    },
+    "errors": []
+  }
+]
